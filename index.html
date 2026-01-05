@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kelvin - Temperature Converter</title>
+</head>
+
+<body>
+    <div class="container">
+        <!-- <h1>convert temperature</h1> -->
+        <label for="celcius"> &deg;C</label>
+        <input type="number" id="celcius" placeholder="Temperature in Celsius" oninput="cel2others()">
+        <label for="fahrenheit"> &deg;F</label>
+        <input type="number" id="fahrenheit" placeholder="Temperature in Fahrenheit" oninput="far2others()">
+        <label for="kelvin">&nbsp;&nbsp;K</label>
+        <input type="number" id="kelvin" placeholder="Temperature in Kelvin" oninput="kel2others()">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
